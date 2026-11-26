@@ -1,26 +1,20 @@
-<div align="center">
-  <img src="images/MR_logo_clean.png" alt="Mikail Radan Logo" width="110"/>
-  <h1>🛒 Retail Pulse — End-to-End Online Retail Customer Segmentation</h1>
-  <p>
-    <strong>Two-Stage Unsupervised ML Pipeline (Isolation Forest + Full-6D K-Means) with Multi-Seed &amp; Bootstrap ARI Validation, Stage-2 Algorithm Benchmarking, OOD Guardrails, and an Interactive Dark Bento Streamlit Dashboard</strong>
-  </p>
+# 🛒 Retail Pulse — Online Retail Customer Segmentation
 
-  <p>
-    <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-    <img src="https://img.shields.io/badge/Scikit--Learn-ML%20Pipeline-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
-    <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-    <img src="https://img.shields.io/badge/Plotly-Interactive-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
-    <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License"/>
-  </p>
+**End-to-end two-stage Machine Learning pipeline and interactive Dark Bento Streamlit dashboard for online retail customer segmentation and anomaly quarantine.**
 
-  <p>
-    <a href="YOUR_STREAMLIT_APP_URL"><strong>🚀 Launch Live Web App (Streamlit Cloud)</strong></a>
-    &nbsp;•&nbsp;
-    <a href="notebooks/customer-segmentation.ipynb"><strong>📓 Explore 20-Cell Notebook</strong></a>
-    &nbsp;•&nbsp;
-    <a href="TECHNICAL_REPORT.md"><strong>📄 Full Technical Report</strong></a>
-  </p>
-</div>
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://online-retail-customer-segmentation-mr.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.9.0-F7931E?logo=scikitlearn&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-10B981)
+
+🔗 **Live Web Application:** [Retail Pulse — Customer Segmentation Platform](https://online-retail-customer-segmentation-mr.streamlit.app/)  
+📄 **Deep-Dive Documentation:** [Engineering & Technical Report (`TECHNICAL_REPORT.md`)](TECHNICAL_REPORT.md)  
+📓 **End-to-End Analysis:** [20-Cell Reproducible Notebook (`notebooks/customer-segmentation.ipynb`)](notebooks/customer-segmentation.ipynb)
+
+This repository is organized into two integrated parts:
+
+* **Part 1 — Machine Learning Pipeline & Notebook (`notebooks/customer-segmentation.ipynb`):** Leakage-free RFM+ feature engineering, Stage-1 `IsolationForest` wholesale quarantine, Stage-2 `K-Means (K=4)` benchmarked against `GMM` & `Agglomerative Ward`, Multi-Seed/Bootstrap `ARI` stability validation, and self-contained `.joblib` serialization.
+* **Part 2 — Retail Pulse Command Center (`app/app.py`):** Interactive dark Bento Grid web dashboard supporting single-customer What-If simulations, batch CSV scoring with OOD guardrails, Pareto revenue analytics, and row-by-row account exploration.
 
 ---
 
@@ -177,5 +171,7 @@ python -m streamlit run app/app.py
 ---
 
 <div align="center">
+  <img src="images/MR_logo_clean.png" alt="Mikail Radan Logo" width="48"/>
+  <br/>
   <sub>Dataset Source: <a href="https://archive.ics.uci.edu/dataset/352/online+retail">UCI Machine Learning Repository — Online Retail (Chen et al., 2012)</a> • Built by <strong>Mikail Radan</strong></sub>
 </div>
